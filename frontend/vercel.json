@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "name": "欧阳叶超AI汽车检修系统",
+  "builds": [
+    {
+      "src": "*.html",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ]
+}
